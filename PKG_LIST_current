@@ -1,5 +1,6 @@
-# v. 2026.07.20 optimized for slackware current
+# v. 2026.10.14 optimized for slackware current
 #
+# 2026.10.14 added btop
 # 2026.10.01 added slackpkg+
 # 2026.07.20 added libmaxminddb (needed by dig command)
 # 2026.06.18 added fprintd (required by pam)
@@ -105,6 +106,7 @@ a/xz
 a/zerofree
 
 #[ap]
+ap/btop
 ap/diffutils
 ap/dmidecode
 ap/groff
