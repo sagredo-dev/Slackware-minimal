@@ -1,5 +1,6 @@
-# v. 2026.10.14 optimized for slackware current
+# v. 2026.12.02 optimized for slackware current
 #
+# 2026.12.02 added l/libtasn1
 # 2026.10.14 added btop
 # 2026.10.01 added slackpkg+
 # 2026.07.20 added libmaxminddb (needed by dig command)
@@ -170,6 +171,7 @@ l/libpcap
 l/libpsl
 l/libseccomp
 l/libsigsegv
+l/libtasn1
 l/libunistring
 l/libuv
 l/libxml2
