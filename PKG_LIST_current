@@ -1,6 +1,6 @@
-# v. 2026.12.02 optimized for slackware current
+# v. 2026.12.16 optimized for slackware current
 #
-# 2026.12.12 added a/grub ap/vim d/pkgconf
+# 2026.12.16 added a/grub ap/vim d/pkgconf a/userspace-rcu
              dropped d/pkg-config
 # 2026.12.02 added l/libtasn1
 # 2026.10.14 added btop
@@ -102,6 +102,7 @@ a/time
 a/tree
 a/udisks
 a/upower
+a/userspace-rcu
 a/utempter
 a/util-linux
 a/volume_key
